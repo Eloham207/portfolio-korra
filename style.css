@@ -1,0 +1,35 @@
+body {
+    margin: 0;
+    background-color: #071426;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+#intro {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+#intro h1 {
+    font-size: 60px;
+    color: #55dfff;
+    text-shadow: 0 0 20px #00bfff;
+}
+
+#intro p {
+    font-size: 20px;
+    letter-spacing: 3px;
+}
+
+#avatarButton {
+    padding: 15px 30px;
+    background: transparent;
+    border: 2px solid #55dfff;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+}
